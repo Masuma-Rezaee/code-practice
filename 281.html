@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      class Person {
+        constructor(name, age) {
+          this.name = name;
+          this.age = age;
+        }
+        awake() {
+          return `${this.name} is getting up`;
+        }
+      }
+
+      class Student extends Person {
+        constructor(name, age, field, school) {
+          super(name, age);
+          this.field = field;
+          this.school = school;
+        }
+        toHomework() {
+          return `${this.name} is doing his homework`;
+        }
+      }
+
+      let obj = new Student("ali", 15, "computer", "high school");
+      console.log(obj);
+      console.log(obj.awake());
+      console.log(obj.toHomework());
+    </script>
+  </body>
+</html>

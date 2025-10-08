@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript objec</title>
+  </head>
+  <body>
+    <script>
+      //3 ways to create an object
+      // 1-using object literal
+      //   let person = {
+      //     firstName: "ali",
+      //     lastName: "ahmadi",
+      //     age: 30,
+      //     fullName: function () {
+      //       return this.firstName + " " + this.lastName;
+      //     },
+      //     skills: {
+      //       html: 100,
+      //       css: 90,
+      //       tailwind: 90,
+      //     },
+      //   };
+      //   console.log(typeof person);
+      //   console.log(person.firstName);
+      //   console.log(person.skills.html);
+      //   console.log(person.fullName());
+      //   //2-using new Object()
+      //   let person1 = new Object({
+      //     firstName: "ali",
+      //     lastName: "ahmadi",
+      //     age: 30,
+      //     fullName: function () {
+      //       return this.firstName + " " + this.lastName;
+      //     },
+      //     skills: {
+      //       html: 100,
+      //       css: 90,
+      //       tailwind: 90,
+      //     },
+      //   });
+      //   console.log(person1.firstName);
+      //   //3-by constructor function
+      //   function Person(name,lastName,age,skills){
+      //     this.name=name;
+      //     this.lastName=lastName;
+      //     this.age=age;
+      //     this.skills=skills
+      //   }
+      //   let person2=new Person('asma','zahidi',30,{html:100,css:90});
+      //   let person3=new Person('fatima','rezaee',14,{computer:100,enlish:100})
+      //   console.log(person2.skills)
+      //   console.log(person2.lastName)
+      //   console.log(person3.lastName)
+      //   console.log(person3.skills)
+      //class method for creating object
+      class Person {
+        constructor(name, age) {
+          this.name = name
+          this.age = age
+        }
+        coding() {
+          return `${this.name} is coding....`;
+        }
+      }
+      let person5 = new Person("soghra", 30);
+      let person6 = new Person("mustafa", "14");
+      console.log(person5);
+      console.log(person5.coding());
+      console.log(person6);
+      console.log(person6.coding());
+    </script>
+  </body>
+</html>
